@@ -54,7 +54,7 @@ const Navbar = () => {
       <div className="md:hidden z-50">
         <button
           onClick={toggleMenu}
-          className="text-[#3D56D9] focus:outline-none"
+          className="text-[#3D56D9] cursor-pointer focus:outline-hidden"
         >
           {isMenuOpen ? (
             <svg
@@ -89,10 +89,10 @@ const Navbar = () => {
             <li key={link.id} className={workSans.className}>
               <Link
                 href={link.url}
-                className={`text-lg font-medium  p-3 rounded-sm transition-all duration-75 ease ${
+                className={`text-lg font-medium  p-3 rounded-xs transition-all duration-75 ease ${
                   pathname === link.url
-                    ? "outline outline-2 outline-[#3D56D9]"
-                    : "outline-none hover:outline-1 hover:outline-[#C76B00] hover:text-[#C76B00]"
+                    ? "outline-solid outline-2 outline-[#3D56D9]"
+                    : "outline-hidden hover:outline-1 hover:outline-[#C76B00] hover:text-[#C76B00]"
                 }`}
                 onClick={() => setIsMenuOpen(false)}
               >
@@ -109,10 +109,10 @@ const Navbar = () => {
               {link.name === "My resume" ? (
                 <a
                   href={link.url}
-                  className={`p-2 px-5 rounded-sm transition-all duration-300 ease-in-out ${
+                  className={`p-2 px-5 rounded-xs transition-all duration-300 ease-in-out ${
                     pathname === link.url
-                      ? "outline outline-2 outline-[#3D56D9] font-bold rounded-lg"
-                      : "outline-none hover:outline-1 hover:outline-[#C76B00] hover:text-[#C76B00] hover:font-bold"
+                      ? "outline-solid outline-2 outline-[#3D56D9] font-bold rounded-lg"
+                      : "outline-hidden hover:outline-1 hover:outline-[#C76B00] hover:text-[#C76B00] hover:font-bold"
                   }`}
                   target="_blank"
                   rel="noopener noreferrer"
@@ -122,10 +122,10 @@ const Navbar = () => {
               ) : (
                 <Link
                   href={link.url}
-                  className={`p-2 px-5 rounded-sm transition-all duration-300 ease-in-out ${
+                  className={`p-2 px-5 rounded-xs transition-all duration-300 ease-in-out ${
                     pathname === link.url
-                      ? "outline outline-2 outline-[#3D56D9] font-bold rounded-lg"
-                      : "outline-none hover:outline-1 hover:outline-[#C76B00] hover:text-[#C76B00] hover:font-bold"
+                      ? "outline-solid outline-2 outline-[#3D56D9] font-bold rounded-lg"
+                      : "outline-hidden hover:outline-1 hover:outline-[#C76B00] hover:text-[#C76B00] hover:font-bold"
                   }`}
                 >
                   {link.name}

@@ -23,7 +23,7 @@ export default function About() {
         </h1>
       </div>
       <section className='flex flex-col items-center gap-7 mb-20 md:h-[536px] md:flex-row justify-center md:gap-0 md:mx-3 lg:gap-10 lg:justify-between'>
-        <figure className='flex-shrink-0 w-[255px] h-[375px] lg:w-full max-w-full md:max-w-[370px] lg:max-w-[470px] md:h-full lg:max-h-[536px]'>
+        <figure className='shrink-0 w-[255px] h-[375px] lg:w-full max-w-full md:max-w-[370px] lg:max-w-[470px] md:h-full lg:max-h-[536px]'>
           <Image
             className='w-full h-full object-cover'
             src='/IMG_1848.JPG'
@@ -33,7 +33,7 @@ export default function About() {
           />
         </figure>
         <article className='flex flex-col gap-6 md:gap-10 md:ml-5'>
-          <div className='lg:max-h-[626px] lg:max-w-[319px] xl:max-w-[100%] overflow-hidden font-normal text-xl leading-7'>
+          <div className='lg:max-h-[626px] lg:max-w-[319px] xl:max-w-full overflow-hidden font-normal text-xl leading-7'>
             <h2 className='my-3 mb-5'>Hello!</h2>
             <p>
               I am a UX/UI designer based in Stockholm. Passionate about
@@ -48,7 +48,7 @@ export default function About() {
               href='https://www.linkedin.com/in/kleopatra-emmanouil/'
               target='_blank'
               rel='noopener noreferrer'
-              className='bg-[#3D56D9] w-full md:w-auto max-w-[306px] rounded-2xl text-white text-center p-2 px-3 md:px-[1px] md:py-2 lg:p-2 lg:px-3 font-thin'
+              className='bg-[#3D56D9] w-full md:w-auto max-w-[306px] rounded-2xl text-white text-center p-2 px-3 md:px-px md:py-2 lg:p-2 lg:px-3 font-thin'
             >
               Connect with me on LinkedIn!
             </Link>

@@ -3,9 +3,10 @@ import projects from "../../utils/projects";
 import Image from "next/image";
 import { spaceMono, workSans } from "../../../fonts/fonts";
 
-const page = ({ params }: { params: { id: string } }) => {
+const page = async ({ params }: { params: Promise<{ id: string }> }) => {
+  const { id } = await params;
   const selectedProject = projects.find(
-    (project) => project.id === parseInt(params.id)
+    (project) => project.id === parseInt(id)
   );
 
   if (!selectedProject) {
