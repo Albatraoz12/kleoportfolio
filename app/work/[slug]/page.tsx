@@ -22,12 +22,6 @@ const page = async ({ params }: { params: Promise<{ slug: string }> }) => {
     { label: "Tools", text: project.Tools },
   ].filter((detail) => detail.text);
 
-  const sections = [
-    { heading: "My Role", text: project.MyRole },
-    { heading: "Impact", text: project.Impact },
-    { heading: "Some of the features", text: project.Features },
-  ].filter((section) => section.text);
-
   return (
     <main
       data-theme="dark"
@@ -65,31 +59,6 @@ const page = async ({ params }: { params: Promise<{ slug: string }> }) => {
           </dl>
         </article>
       </section>
-      <div className="flex flex-col gap-20 mx-auto mt-20 max-w-[774px] empty:hidden">
-        {sections.map((section) => (
-          <section key={section.heading}>
-            <h2 className={`${gloock.className} mb-6 text-2xl`}>
-              {section.heading}
-            </h2>
-            <p className="text-lg">{section.text}</p>
-          </section>
-        ))}
-        {project.Images.map((image) => (
-          <section key={image.image}>
-            <h2 className={`${gloock.className} mb-6 text-2xl`}>
-              {image.title}
-            </h2>
-            <figure className="flex justify-center">
-              <Image
-                height={914}
-                width={610}
-                src={image.image}
-                alt={image.title}
-              />
-            </figure>
-          </section>
-        ))}
-      </div>
     </main>
   );
 };

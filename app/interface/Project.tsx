@@ -9,8 +9,4 @@ export interface Project {
   Role: string;
   Responsibilities: string;
   Tools: string;
-  MyRole: string;
-  Impact: string;
-  Features: string;
-  Images: { title: string; image: string }[];
 }

@@ -14,7 +14,7 @@ const ProjectCard = ({ project }: { project: Project }) => {
         alt=""
         fill
         sizes="(min-width: 768px) 50vw, 100vw"
-        className="object-contain mix-blend-multiply"
+        className="object-contain"
       />
       <span
         aria-hidden="true"
