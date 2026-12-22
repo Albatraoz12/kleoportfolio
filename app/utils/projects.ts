@@ -1,19 +1,29 @@
-interface Project {
-  id: number;
-  title: string;
-  introImg: string;
-  sideTitle: string;
-  Introduction: string;
-  Role: string;
-  Impact: string;
-  Features: string;
-  Images: { title: string; image: string }[];
-}
+import type { Project } from "../interface/Project";
 
 const projects: Project[] = [
   {
+    id: 2,
+    slug: "fund-details",
+    title: "Fund Details",
+    cardImage: "/case2.png",
+  },
+  {
+    id: 3,
+    slug: "savings-calculator",
+    title: "Savings Calculator",
+    cardImage: "/portfolio/IntroCase.png",
+  },
+  {
+    id: 4,
+    slug: "savings-overview",
+    title: "Savings Overview User Test",
+    cardImage: "/case2.png",
+  },
+  {
     id: 1,
+    slug: "seb-nexus",
     title: "SEB",
+    cardImage: "/case.png",
     introImg: "/portfolio/IntroCase.png",
     sideTitle: "An innovative tool for the employees of SEB",
     Introduction:
