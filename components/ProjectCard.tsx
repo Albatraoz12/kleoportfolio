@@ -14,7 +14,11 @@ const ProjectCard = ({ project }: { project: Project }) => {
         alt=""
         fill
         sizes="(min-width: 768px) 50vw, 100vw"
-        className="object-contain transition-opacity duration-300 group-hover:opacity-70 group-focus-visible:opacity-70"
+        className="object-contain mix-blend-multiply"
+      />
+      <span
+        aria-hidden="true"
+        className="absolute inset-0 bg-black/10 opacity-0 transition-opacity duration-300 group-hover:opacity-100 group-focus-visible:opacity-100"
       />
       <span
         className={`${gloock.className} absolute inset-0 flex justify-center items-center px-4 text-center text-3xl lg:text-[42px] opacity-0 transition-opacity duration-300 group-hover:opacity-100 group-focus-visible:opacity-100 [@media(hover:none)]:opacity-100`}
