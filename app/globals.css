@@ -1,38 +1,30 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import 'tailwindcss';
 
-.animate-peek {
-  animation: peek 1s infinite;
+@theme {
+  --color-cream: #fffdc4;
+  --color-ink: #2e3005;
 }
 
-@media (min-width: 425px) {
-  .animation-text {
-    width: 350px;
-  }
-}
-@media (min-width: 375px) {
-  .animation-text {
-    width: 350px;
+/*
+  The default border color has changed to `currentcolor` in Tailwind CSS v4,
+  so we've added these compatibility styles to make sure everything still
+  looks the same as it did with Tailwind CSS v3.
+
+  If we ever want to remove these styles, we need to add an explicit border
+  color utility to any element that depends on these defaults.
+*/
+@layer base {
+  *,
+  ::after,
+  ::before,
+  ::backdrop,
+  ::file-selector-button {
+    border-color: var(--color-gray-200, currentcolor);
   }
 }
 
-@keyframes peek {
-  0% {
-    transform: translateY(5px);
-    opacity: 0;
-  }
-  25% {
-    transform: translateY(0);
-    opacity: 1;
-  }
-  75% {
-    transform: translateY(0);
-    opacity: 1;
-  }
-  95%,
-  100% {
-    transform: translateY(5px);
-    opacity: 0;
-  }
+/* Project pages use the inverted colors, including navbar and footer */
+body:has([data-theme='dark']) {
+  background-color: var(--color-ink);
+  color: var(--color-cream);
 }

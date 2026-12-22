@@ -1,11 +1,10 @@
-import { Space_Mono, Work_Sans } from 'next/font/google';
+import { Gloock, Inter } from 'next/font/google';
 
-export const spaceMono = Space_Mono({
+export const gloock = Gloock({
   subsets: ['latin'],
-  weight: ['700', '400'],
+  weight: '400',
 });
 
-export const workSans = Work_Sans({
+export const inter = Inter({
   subsets: ['latin'],
-  weight: ['400', '500', '700'],
 });

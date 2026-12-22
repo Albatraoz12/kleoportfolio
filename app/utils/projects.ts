@@ -1,38 +1,58 @@
-interface Project {
-  id: number;
-  title: string;
-  introImg: string;
-  sideTitle: string;
-  Introduction: string;
-  Role: string;
-  Impact: string;
-  Features: string;
-  Images: { title: string; image: string }[];
-}
+import type { Project } from "../interface/Project";
 
 const projects: Project[] = [
   {
     id: 1,
-    title: "SEB",
-    introImg: "/portfolio/IntroCase.png",
+    slug: "fund-details",
+    title: "Fund Details",
+    cardImage: "/portfolio/cards/iphone-16-pro.png",
+    introImg: "",
+    sideTitle: "",
+    Introduction:
+      "SEB, one of Scandinavia's leading banks, needed a reimagined fund details page for their private app. Leading the end-to-end UX design process, I gathered data and customer insights to deeply understand user needs. The result is a fund details page that delights existing customers while lowering the barrier for new investors.",
+    Role: "UX designer",
+    Responsibilities: "UX design, User research, User testing",
+    Tools: "Figma, Lookback for user testing and interviews",
+  },
+  {
+    id: 2,
+    slug: "savings-overview-empty-state",
+    title: "Savings Empty State",
+    cardImage: "/portfolio/cards/iphone-15.png",
+    introImg: "/portfolio/cards/iphone-15.png",
     sideTitle: "An innovative tool for the employees of SEB",
     Introduction:
-      "Nexus is SEB's comprehensive, web-based internal tool designed to streamline and enhance the efficiency of various banking operations. By integrating seamlessly with all internal application tones, Nexus provides a unified platform that supports multiple internal teams across the bank. Its primary objective is to build common functions and provide consistent support to roles such as advisors and service managers, ensuring these tools are efficient and user-friendly. By centralizing these functions, Nexus aims to improve overall workflow, data accuracy, and customer service across SEB.",
-    Role: "As the UX Design Lead for Nexus, I ensure the cohesiveness of all products integrated into Nexus, maintaining a consistent design language across internal tools for advisors and service managers. My responsibilities include conducting UX research, presenting key findings for our stakeholders and the agile team, wireframing, prototyping, and user testing. I innovate within Nexus, creating or improving features based on user feedback. Utilizing Figma and motion design, I collaborate closely with other UX designers, visual designers, developers, product owners, and managers to align design efforts. My role is crucial in maintaining the consistency and quality of Nexus, ensuring all our micro frontends follow SEB's design guidelines and accessibility standards.",
-    Impact:
-      "My role has a profound impact on the platform by ensuring a cohesive and consistent user experience across all integrated products. I drive enhancements through UX research, wireframing, and prototyping, which leads to user-centered innovations and improvements. My adherence to SEB’s design guidelines ensures that all features meet high standards of quality and accessibility. Additionally, my collaborative efforts with UX designers, developers, and product teams foster effective alignment and integration, which enhances the overall functionality and user satisfaction of Nexus. This holistic approach contributes to maintaining Nexus as a unified, intuitive, and continuously evolving tool that effectively supports SEB's employees",
-    Features:
-      "In my role, I have worked on several key features of Nexus. I contributed to the development of new solutions, which allows advisors and service managers to help private and corporate customers and assist them with their banking errands. I worked on the admin tool, which allows developers and product owners to view and manage micro frontends (MFEs) across different channel environments and add new MFEs. I contributed to the customer selector feature, allowing internal users to efficiently search for private or corporate customers, streamlining the process of accessing customer information. Furthermore, I worked close to other UX designers and visual designers to create a smart and effective navigation through the external and internal channels in SEB.",
-    Images: [
-      {
-        title: "Admin tool",
-        image: "/portfolio/case.jpg",
-      },
-      {
-        title: "Customer search",
-        image: "/portfolio/case2.jpg",
-      },
-    ],
+      "SEB is actively modernizing its investment experience to attract a younger generation of investors. As part of this initiative, I designed an empty state featuring an interactive savings calculator, helping users visualize how their money could grow over time. This was a collaborative, agile project, refined in close partnership with our visual designer to ensure a seamless and engaging end result.",
+    Role: "UX designer",
+    Responsibilities: "UX design, User research",
+    Tools: "Figma",
+  },
+  {
+    id: 3,
+    slug: "savings-overview-user-test",
+    title: "Savings overview User test",
+    cardImage: "/portfolio/cards/iphone-16-pro-2.png",
+    introImg: "/portfolio/cards/iphone-16-pro-2.png",
+    sideTitle: "",
+    Introduction:
+      "This is a user research and testing project for SEB. I collaborated with fellow UX designers to concept and test a redesigned savings overview for the private app. We introduced new design elements, refined information hierarchy, and expanded functionality to better serve users. To ground our decisions in real user behaviour, we ran card sorting sessions, presenting customers with components from the existing overview and asking them to reorganise them in whatever order felt most intuitive. We paired this with in-depth interviews to understand how customers think and behave when managing their investments, ensuring every design decision was backed by genuine insight.",
+    Role: "UX designer",
+    Responsibilities: "User research",
+    Tools: "Figma",
+  },
+  {
+    id: 4,
+    slug: "internalchannel",
+    title: "Internal Channel at SEB",
+    cardImage: "/portfolio/cards/case.png",
+    introImg: "/portfolio/cards/case.png",
+    sideTitle: "",
+    Introduction:
+      "Nexus is SEB's internal web-based platform designed to streamline banking operations across the organisation. It serves as a unified hub for advisors and service managers — centralising key functions, improving workflow efficiency, and ensuring a consistent, user-friendly experience across all internal tools and teams. By maintaining a cohesive design language and grounding every decision in user research, Nexus has evolved into an intuitive, continuously improving tool that meaningfully raises the quality and accessibility of SEB's internal operations.",
+    Role: "UX Design Lead",
+    Responsibilities:
+      "UX Design, Stakeholder Management, User research, Component Design, Design Coach",
+    Tools: "",
   },
 ];
 
