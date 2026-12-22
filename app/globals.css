@@ -2,7 +2,7 @@
 
 @theme {
   --color-cream: #fffdc4;
-  --color-ink: #2a2a0a;
+  --color-ink: #2e3005;
 }
 
 /*
@@ -21,4 +21,10 @@
   ::file-selector-button {
     border-color: var(--color-gray-200, currentcolor);
   }
+}
+
+/* Project pages use the inverted colors, including navbar and footer */
+body:has([data-theme='dark']) {
+  background-color: var(--color-ink);
+  color: var(--color-cream);
 }
