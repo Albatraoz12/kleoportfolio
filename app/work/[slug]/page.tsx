@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 import { notFound } from "next/navigation";
 import projects from "@/app/utils/projects";
 import { gloock } from "@/fonts/fonts";
@@ -9,11 +10,16 @@ export function generateStaticParams() {
 
 const page = async ({ params }: { params: Promise<{ slug: string }> }) => {
   const { slug } = await params;
-  const project = projects.find((project) => project.slug === slug);
+  const index = projects.findIndex((project) => project.slug === slug);
 
-  if (!project) {
+  if (index === -1) {
     notFound();
   }
+
+  const project = projects[index];
+  // Wraps around, so the first and last projects link to each other
+  const previous = projects[(index - 1 + projects.length) % projects.length];
+  const next = projects[(index + 1) % projects.length];
 
   // Empty strings are hidden until the content is filled in
   const details = [
@@ -27,7 +33,7 @@ const page = async ({ params }: { params: Promise<{ slug: string }> }) => {
       data-theme="dark"
       className="w-full px-4 md:px-14 pt-[88px] md:pt-[114px]"
     >
-      <section className="grid gap-12 lg:grid-cols-2 lg:items-center lg:min-h-[calc(100vh-114px)]">
+      <section className="grid gap-12 lg:grid-cols-2 lg:items-center lg:min-h-[calc(100vh-300px)]">
         <figure className="flex justify-center">
           <Image
             className="w-full max-w-[610px]"
@@ -59,6 +65,31 @@ const page = async ({ params }: { params: Promise<{ slug: string }> }) => {
           </dl>
         </article>
       </section>
+      <nav
+        aria-label="Projects"
+        className="flex justify-between gap-6 border-t border-cream/30 mt-8 pt-6"
+      >
+        <Link href={`/work/${previous.slug}`} className="group py-2">
+          <span className="block text-sm">
+            <span aria-hidden="true">&larr; </span>Previous project
+          </span>
+          <span
+            className={`${gloock.className} block text-xl lg:text-2xl underline-offset-8 group-hover:underline`}
+          >
+            {previous.title}
+          </span>
+        </Link>
+        <Link href={`/work/${next.slug}`} className="group py-2 text-right">
+          <span className="block text-sm">
+            Next project<span aria-hidden="true"> &rarr;</span>
+          </span>
+          <span
+            className={`${gloock.className} block text-xl lg:text-2xl underline-offset-8 group-hover:underline`}
+          >
+            {next.title}
+          </span>
+        </Link>
+      </nav>
     </main>
   );
 };
