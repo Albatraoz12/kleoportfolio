@@ -21,7 +21,7 @@ const Navbar = () => {
   ];
 
   return (
-    <nav className="fixed top-0 inset-x-0 z-20 flex justify-between items-center h-[88px] md:h-[114px] px-4 md:px-14 bg-transparent">
+    <nav className=" top-0 inset-x-0 z-20 flex justify-between items-center h-[88px] md:h-[114px] px-4 md:px-14 bg-transparent">
       <Link href="/" className={`${gloock.className} text-base md:text-xl`}>
         Kleopatra Emmanouil
       </Link>
