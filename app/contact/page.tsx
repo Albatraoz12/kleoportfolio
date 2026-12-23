@@ -27,14 +27,6 @@ export default function Contact() {
           places the users at the heart of every design decision, striving to
           create captivating and delightful experiences.
         </p>
-        <a
-          href="/Kleopatra Emmanouil CV.pdf"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="text-base underline"
-        >
-          My resume
-        </a>
       </div>
       <ContactForm />
     </main>

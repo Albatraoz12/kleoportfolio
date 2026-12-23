@@ -28,3 +28,10 @@ body:has([data-theme='dark']) {
   background-color: var(--color-ink);
   color: var(--color-cream);
 }
+
+/* Stop the page from scrolling behind the full screen mobile menu */
+@media (width < 48rem) {
+  body:has(#nav-menu[data-open='true']) {
+    overflow: hidden;
+  }
+}
