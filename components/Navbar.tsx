@@ -21,8 +21,8 @@ const Navbar = () => {
   ];
 
   return (
-    <nav className=" top-0 inset-x-0 z-20 flex justify-between items-center h-[88px] md:h-[114px] px-4 md:px-14 bg-transparent">
-      <Link href="/" className={`${gloock.className} text-base md:text-xl`}>
+    <nav className="top-0 inset-x-0 z-20 flex justify-between items-center h-[88px] md:h-[114px] px-4 md:px-14 bg-transparent">
+      <Link href="/" className={`${gloock.className} text-base md:text-md`}>
         Kleopatra Emmanouil
       </Link>
       <div className="flex items-center gap-3 md:gap-6">
@@ -32,7 +32,7 @@ const Navbar = () => {
               <Link
                 href={link.url}
                 aria-current={link.isActive ? "page" : undefined}
-                className={`text-sm md:text-base underline-offset-8 hover:underline ${
+                className={`text-xs md:text-sm underline-offset-8 hover:underline ${
                   link.isActive ? "underline" : ""
                 }`}
               >
