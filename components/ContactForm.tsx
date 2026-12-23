@@ -29,7 +29,7 @@ const ContactForm = () => {
 
   const label = (name: Field, text: string) => (
     <label htmlFor={name} className="text-base">
-      {text} <span className="text-xs opacity-80">(required)</span>
+      {text} <span className="text-sm opacity-80">(required)</span>
     </label>
   );
 
@@ -44,7 +44,7 @@ const ContactForm = () => {
     <form action={formAction} className="flex w-full max-w-[560px] flex-col gap-4">
       <fieldset>
         <legend className="mb-2 text-lg">Name</legend>
-        <div className="grid grid-cols-2 gap-3">
+        <div className="grid grid-cols-1 min-[360px]:grid-cols-2 gap-3">
           <div>
             {label("firstName", "First name")}
             <input type="text" autoComplete="given-name" {...fieldProps("firstName")} />

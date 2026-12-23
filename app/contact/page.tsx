@@ -12,14 +12,13 @@ export default function Contact() {
       <h1 className="sr-only">Contact</h1>
       <Image
         className="w-full max-w-[420px] h-auto aspect-3/4 object-cover"
-        src="/IMG_1848.JPG"
-        // Intrinsic size of the 4:3 source, so the portrait crop stays sharp
-        width={747}
-        height={560}
+        src="/portfolio/contact-image.webp"
+        width={750}
+        height={1000}
         alt="A picture of Kleopatra with a smile on her face"
         priority
       />
-      <div className="flex max-w-[560px] flex-col items-center gap-4 text-center text-lg">
+      <div className="flex max-w-[560px] flex-col items-center gap-4 text-center text-base md:text-lg">
         <p>
           Kleopatra Emmanouil is a Stockholm-based Product Designer, passionate
           about understanding user needs and crafting exceptional interfaces.
