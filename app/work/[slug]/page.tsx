@@ -46,16 +46,16 @@ const page = async ({ params }: { params: Promise<{ slug: string }> }) => {
         </figure>
         <article className="w-full max-w-[640px] mx-auto">
           <h1
-            className={`${gloock.className} mb-10 lg:mb-16 text-center text-3xl lg:text-[42px]`}
+            className={`${gloock.className} mb-10 lg:mb-16 text-center text-3xl lg:text-4xl text-balance`}
           >
             {project.sideTitle || project.title}
           </h1>
           {project.Introduction && (
-            <p className="text-lg lg:text-[26px] leading-snug">
+            <p className="text-base md:text-lg xl:text-xl leading-relaxed">
               {project.Introduction}
             </p>
           )}
-          <dl className="mt-12 lg:mt-16 flex flex-col gap-5">
+          <dl className="mt-12 lg:mt-16 flex flex-col gap-5 text-base md:text-lg">
             {details.map((detail) => (
               <div key={detail.label}>
                 <dt className="font-bold">{detail.label}:</dt>
@@ -70,21 +70,21 @@ const page = async ({ params }: { params: Promise<{ slug: string }> }) => {
         className="flex justify-between gap-6 border-t border-cream/30 mt-8 pt-6"
       >
         <Link href={`/work/${previous.slug}`} className="group py-2">
-          <span className="block text-sm">
+          <span className="block text-sm whitespace-nowrap">
             <span aria-hidden="true">&larr; </span>Previous project
           </span>
           <span
-            className={`${gloock.className} block text-xl lg:text-2xl underline-offset-8 group-hover:underline`}
+            className={`${gloock.className} block text-lg md:text-xl lg:text-2xl underline-offset-8 group-hover:underline`}
           >
             {previous.title}
           </span>
         </Link>
         <Link href={`/work/${next.slug}`} className="group py-2 text-right">
-          <span className="block text-sm">
+          <span className="block text-sm whitespace-nowrap">
             Next project<span aria-hidden="true"> &rarr;</span>
           </span>
           <span
-            className={`${gloock.className} block text-xl lg:text-2xl underline-offset-8 group-hover:underline`}
+            className={`${gloock.className} block text-lg md:text-xl lg:text-2xl underline-offset-8 group-hover:underline`}
           >
             {next.title}
           </span>
